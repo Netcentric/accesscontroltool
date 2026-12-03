@@ -536,6 +536,7 @@
                             <exclude>.mvn/**</exclude>
                             <!-- https://github.com/mojohaus/license-maven-plugin/issues/831 -->
                             <exclude>target/**</exclude>
+                            <exclude>release.properties</exclude>
                         </excludes>
                         <roots>${project.basedir}</roots>
                     </configuration>
